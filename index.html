@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuizMaster | Interactive Quiz</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <!-- Quiz Header -->
+        <header class="quiz-header">
+            <h1>🧠 QuizMaster</h1>
+            <p>Challenge yourself and test your knowledge!</p>
+        </header>
+
+        <!-- Quiz Content -->
+        <section id="welcome-screen" class="welcome-screen">
+           <div class="welcome-icon">🎯</div>
+           <h2>Ready to Challenge Yourself?</h2>
+           <p>Test your knowledge with 5 exciting questions!</p>
+           <ul class="quiz-features">
+               <li>📝 5 Multiple-Choice Questions</li>
+               <li>🏆 Track Your Score</li>
+               <li>🔄 Play Again Anytime</li>
+           </ul>
+           <button id="start-btn" class="start-btn">Start Quiz 🚀</button>
+        </section>
+
+        <main id="quiz" class="hidden">
+
+            <!-- Progress Section -->
+            <div class="progress-section">
+                <span id="question-number">Question 1 of 5</span>
+                <span id="score">Score: 0</span>
+                <span id="timer">⏳ 15s</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+
+            <!-- Question -->
+            <h2 id="question">Question will appear here</h2>
+
+            <!-- Answer Options -->
+            <div id="answer-buttons" class="answer-buttons">
+
+                <button class="answer-btn">Option A</button>
+                <button class="answer-btn">Option B</button>
+                <button class="answer-btn">Option C</button>
+                <button class="answer-btn">Option D</button>
+
+            </div>
+
+            <!-- Navigation Button -->
+            <div class="quiz-footer">
+                <button id="next-btn" class="next-btn">Next →</button>
+            </div>
+
+        </main>
+
+        <!-- Result Section -->
+        <section id="result-container" class="result-container hidden">
+
+            <h2>🎉 Quiz Completed!</h2>
+
+            <p id="final-score">Your score: 0 / 5</p>
+
+            <p id="result-message">Great effort!</p>
+
+            <button id="restart-btn" class="restart-btn">
+                🔄 Restart Quiz
+            </button>
+
+        </section>
+
+    </div>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
